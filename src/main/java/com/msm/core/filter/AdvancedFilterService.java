@@ -23,7 +23,6 @@ import jakarta.persistence.metamodel.Attribute;
 import jakarta.persistence.metamodel.EntityType;
 import jakarta.persistence.metamodel.SingularAttribute;
 import lombok.Data;
-import org.hibernate.metamodel.model.domain.internal.SingularAttributeImpl;
 
 import java.math.BigDecimal;
 import java.util.ArrayList;
@@ -62,7 +61,7 @@ public class AdvancedFilterService {
         if(Utils.CL.isEmpty(objectFilterRequest.getReturnFields())) {
             selectExpr = new HashMap<>();
             for (SingularAttribute<?,?> attr : entityType.getSingularAttributes()) {
-                Attribute.PersistentAttributeType type = ((SingularAttributeImpl<?,?>) attr).getAttributeClassification().getJpaClassification();
+                Attribute.PersistentAttributeType type = attr.getPersistentAttributeType();
                 if(Attribute.PersistentAttributeType.BASIC.equals(type)) {
                     selectExpr.put(attr.getName(), root.get(attr.getName()));
                 }

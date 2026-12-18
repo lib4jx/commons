@@ -27,7 +27,9 @@ dependencies {
 
 Yêu cầu: **Java 21**, **PostgreSQL** (cần extension `unaccent` cho toán tử `LIKE`/`CONTAINS`).
 
-Thư viện khai báo các dependency dạng `implementation`. Nếu code của service dùng trực tiếp type của jOOQ (3.21.x), Jackson, QueryDSL (OpenFeign 6.10.x) hay Hibernate 6.6 thì phải tự khai báo các dependency đó, đúng version.
+Thư viện khai báo các dependency dạng `implementation`. Nếu code của service dùng trực tiếp type của jOOQ (3.21.x), Jackson 2, QueryDSL (OpenFeign 6.10.x) hay Hibernate thì phải tự khai báo các dependency đó, đúng version.
+
+Dòng 3.x (nhánh `3.x`) dùng Hibernate 7.4 / Jakarta Persistence 3.2, cho service Spring Boot 4. Service còn ở Spring Boot 3.5 (Hibernate 6.6) dùng dòng 2.x (nhánh `main`).
 
 ## Cấu trúc package
 

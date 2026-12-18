@@ -63,9 +63,9 @@ dependencies {
     annotationProcessor("jakarta.persistence:jakarta.persistence-api")
     // =======================================================================
 
-    implementation("jakarta.persistence:jakarta.persistence-api:3.1.0")
-    implementation("org.hibernate.validator:hibernate-validator:8.0.2.Final")
-    implementation("org.hibernate.orm:hibernate-core:6.6.22.Final")
+    implementation("jakarta.persistence:jakarta.persistence-api:3.2.0")
+    implementation("jakarta.validation:jakarta.validation-api:3.1.1")
+    implementation("org.hibernate.orm:hibernate-core:7.4.18.Final")
 
 
 
